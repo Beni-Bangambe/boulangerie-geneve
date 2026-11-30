@@ -1,0 +1,161 @@
+:root {
+  --creme: #FFF8EC;
+  --brun: #3E2A1E;
+  --citron: #F2C94C;
+  --caramel: #9A4F13;
+  --beige: #F3E3C3;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Lato', Arial, sans-serif;
+  background-color: var(--creme);
+  color: var(--brun);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px 32px;
+  background-color: var(--beige);
+}
+
+.logo {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--brun);
+  text-decoration: none;
+}
+
+nav a {
+  margin-left: 20px;
+  color: var(--caramel);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.accueil {
+  text-align: center;
+  padding: 96px 24px;
+  color: var(--creme);
+  background: linear-gradient(rgba(62, 42, 30, 0.55), rgba(62, 42, 30, 0.55)),
+              url("images/accueil.jpg") center / cover no-repeat;
+}
+
+.accueil h1 {
+  font-size: 2.8rem;
+  margin: 0 0 8px;
+}
+
+.slogan {
+  font-size: 1.4rem;
+  font-style: italic;
+}
+
+.accueil p {
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.bouton {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 12px 28px;
+  background-color: var(--citron);
+  color: var(--brun);
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 8px;
+}
+
+.bouton:hover {
+  background-color: var(--creme);
+}
+
+.produits {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.produits h2 {
+  text-align: center;
+  font-size: 2rem;
+}
+
+.cartes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px;
+}
+
+.carte {
+  background-color: var(--beige);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.carte img {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.carte h3 {
+  margin: 16px 16px 4px;
+}
+
+.carte p {
+  margin: 0 16px 16px;
+}
+
+.contact {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 48px 24px;
+}
+
+.contact h1 {
+  font-size: 2.2rem;
+}
+
+.contact ul {
+  list-style: none;
+  padding: 0;
+}
+
+.contact li {
+  padding: 8px 0;
+  border-bottom: 1px solid var(--beige);
+}
+
+footer {
+  background-color: var(--brun);
+  color: var(--creme);
+  text-align: center;
+  padding: 24px;
+  font-size: 0.9rem;
+}
+
+footer p {
+  margin: 4px 0;
+}
