@@ -4,15 +4,65 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Boulangerie Pâtisserie Genève – Carouge</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
   <header>
-    <h1>Boulangerie Pâtisserie Genève</h1>
-    <p>Goûtez l’amour dans chaque bouchée</p>
+    <a href="index.html" class="logo">Boulangerie Pâtisserie Genève</a>
+    <nav>
+      <a href="index.html">Accueil</a>
+      <a href="produits.html">Nos produits</a>
+      <a href="apropos.html">À propos</a>
+      <a href="contact.html">Contact</a>
+    </nav>
   </header>
+
   <main>
-    <h2>Bienvenue à Carouge</h2>
-    <p>Retrouvez nos tartes au citron, nos tresses, nos croissants et nos cakes, faits maison chaque matin.</p>
+    <section class="accueil">
+      <h1>Boulangerie Pâtisserie Genève</h1>
+      <p class="slogan">Goûtez l’amour dans chaque bouchée</p>
+      <p>Bienvenue à Carouge ! Chaque matin, nous pétrissons, façonnons et cuisons pour vous du pain frais, des viennoiseries dorées et des pâtisseries faites maison. Entrez, la porte est ouverte.</p>
+      <a href="produits.html" class="bouton">Découvrir nos produits</a>
+    </section>
+
+    <section class="produits">
+      <h2>Nos produits vedettes</h2>
+      <div class="cartes">
+
+        <article class="carte">
+          <img src="images/tarte-citron.jpg" alt="Tarte au citron meringuée">
+          <h3>Tarte au citron</h3>
+          <p>Une pâte croustillante, une crème au citron bien acidulée et une meringue légère. La douceur et le peps dans la même bouchée.</p>
+        </article>
+
+        <article class="carte">
+          <img src="images/tresse.jpg" alt="Tresse dorée">
+          <h3>Tresse</h3>
+          <p>Notre tresse dorée est pétrie le matin même. Moelleuse à cœur, elle accompagne parfaitement le petit-déjeuner du dimanche.</p>
+        </article>
+
+        <article class="carte">
+          <img src="images/croissant.jpg" alt="Croissant pur beurre">
+          <h3>Croissant</h3>
+          <p>Pur beurre, feuilleté et croustillant, il sort du four chaque matin. À manger encore tiède, si vous pouvez attendre.</p>
+        </article>
+
+        <article class="carte">
+          <img src="images/cake.jpg" alt="Cake aux fruits">
+          <h3>Cakes</h3>
+          <p>Nature, au citron ou aux fruits secs : nos cakes sont faits pour être partagés, ou pas.</p>
+        </article>
+
+      </div>
+    </section>
   </main>
+
+  <footer>
+    <p>Rue de l’Exemple 12, 1227 Carouge · 022 000 00 00 · bonjour@example.com</p>
+    <p>Mardi à vendredi : 6h30 à 18h30 · Samedi : 6h30 à 17h · Dimanche : 7h à 13h · Lundi : fermé</p>
+    <p>Site fictif réalisé dans le cadre d’un projet scolaire (PPE).</p>
+  </footer>
+
 </body>
 </html>
